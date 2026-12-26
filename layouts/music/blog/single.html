@@ -41,7 +41,7 @@
                 <i class="fa-regular fa-music mr-2"></i>
                 {{ range $i,$p:= $pieces }}
                   <a
-                    href="{{ `piano/pieces/` | relLangURL }}{{ . | urlize | lower }}/"
+                    href="{{ `archive/music/piano-pieces/` | relLangURL }}{{ . | urlize | lower }}/"
                     class=""
                     >{{ . }}{{ if ne $i (sub (len $pieces) 1) }}
                       {{ "," }}

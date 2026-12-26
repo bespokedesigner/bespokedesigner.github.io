@@ -11,14 +11,14 @@ logo_height = "32px"
 # if logo_webp set false, will not generate WEBP version of logo | default is true
 logo_webp = true
 # logo text will only show when logo is missing.
-logo_text = "Bespoke Designer"
+logo_text = "Ghosts & Music"
 # navbar fixed to top
 navbar_fixed = true
 # theme-mode
 theme_switcher = true
 theme_default = "system" # available options [light/dark/system]
 # Main Sections
-mainSections = ["music", "writing"]
+mainSections = ["writing"]
 # contact form action
 contact_form_action = "https://formspree.io/f/mrbeelqj" # contact form works with [https://airform.io/] or [https://formspree.io]
 # google tag manager, see https://developers.google.com/tag-manager/
@@ -46,7 +46,7 @@ link = "contact"
 [search]
 enable = true
 primary_color = "#121212"
-include_sections = ["piano"]
+include_sections = ["writing"]
 show_image = true
 show_description = true
 show_tags = true
@@ -62,8 +62,8 @@ content = "<span class='text-center block'>♥️ Loving Hugoplate? <a class='un
 # seo meta data for OpenGraph / Twitter Card
 # seo module: https://github.com/gethugothemes/hugo-modules/tree/master/seo-tools/basic-seo
 [metadata]
-keywords = ["Graphic Designer", "Piano"]
-description = "Bespoke Designer"
+keywords = ["Writing", "Fiction", "Kell & Co", "Story Grid"]
+description = "Ghosts & Music — supernatural fiction, Kell & Co, short stories, and Story Grid craft notes by Annette McHattie."
 author = "Annette McHattie"
 twitter = ""
 image = "images/og-image.png"

@@ -5,43 +5,19 @@ url = "/"
 weight = 1
 
 [[main]]
-name = "Music"
-url = "/music"
-weight = 2
-
-[[main]]
-name = "Practice"
-parent = "Music"
-url = "/music/blog"
-weight = 1
-
-[[main]]
-name = "Piano Pieces"
-parent = "Music"
-url = "/music/piano-pieces"
-weight = 2
-
-[[main]]
-name = "Writing"
-weight = 3
-
-[[main]]
 name = "Kell & Co"
-parent = "Writing"
 url = "/writing/kell-and-co"
-weight = 1
+weight = 2
 
 [[main]]
 name = "Short Stories"
-parent = "Writing"
 url = "/writing/blog"
-weight = 2
+weight = 3
 
 [[main]]
 name = "Story Grid"
-parent = "Writing"
 url = "/writing/story-grid"
-weight = 3
+weight = 4
 
 
 # footer menu
@@ -51,6 +27,11 @@ url = "/about"
 weight = 1
 
 [[footer]]
+name = "Archive"
+url = "/archive"
+weight = 2
+
+[[footer]]
 name = "Privacy Policy"
 url = "/privacy-policy"
-weight = 2
+weight = 3

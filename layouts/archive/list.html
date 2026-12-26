@@ -1,0 +1,37 @@
+{{ define "main" }}
+  {{ partial "page-header" . }}
+
+  <section class="section-sm">
+    <div class="container">
+      {{ with .Description }}
+        <div class="row justify-center mb-12">
+          <div class="lg:col-8 text-center">
+            <p class="text-lg">{{ . | markdownify }}</p>
+          </div>
+        </div>
+      {{ end }}
+
+      {{ with .Params.items }}
+        <div class="row gy-5 justify-center">
+          {{ range . }}
+            <div class="md:col-6 lg:col-4">
+              <article class="border-border dark:border-darkmode-border h-full overflow-hidden rounded-md border bg-body dark:bg-darkmode-body flex flex-col">
+                {{ with .image }}
+                  {{ partial "image" (dict "Src" . "Alt" $.Title "Class" "w-full h-48 object-cover" "DisplayMD" "480x" "DisplaySM" "400x") }}
+                {{ end }}
+                <div class="p-6 flex flex-col flex-1">
+                  <h2 class="mb-3 text-h4">{{ .title | markdownify }}</h2>
+                  <p class="mb-5 flex-1">{{ .description | markdownify }}</p>
+                  <a class="font-semibold text-primary" href="{{ .link | relLangURL }}">
+                    {{ .link_label }}
+                    <i class="fa fa-arrow-right pl-2"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}
