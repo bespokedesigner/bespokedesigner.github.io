@@ -1,0 +1,135 @@
+{{ define "main" }}
+  {{ with .Params.banner }}
+    <section class="section pt-14">
+      <div class="container">
+        <div class="row items-center justify-between gy-5">
+          <div class="lg:col-7">
+            {{ with .eyebrow }}
+              <p class="mb-4 font-primary text-sm font-semibold uppercase tracking-[0.16em] text-primary">
+                {{ . | markdownify }}
+              </p>
+            {{ end }}
+            <h1 class="mb-5 text-h2 lg:text-h1">
+              {{ .title | markdownify }}
+            </h1>
+            <p class="mb-8 max-w-[680px] text-lg leading-relaxed">
+              {{ .content | markdownify }}
+            </p>
+            <div class="mb-8 flex flex-wrap gap-3">
+              {{ with .primary_button }}
+                {{ if .enable }}
+                  <a class="btn btn-primary" href="{{ .link | absURL }}">
+                    {{ .label }}
+                    <i class="fa fa-arrow-right pl-2"></i>
+                  </a>
+                {{ end }}
+              {{ end }}
+              {{ with .secondary_button }}
+                {{ if .enable }}
+                  <a class="btn btn-outline-primary" href="{{ .link | absURL }}">
+                    {{ .label }}
+                  </a>
+                {{ end }}
+              {{ end }}
+            </div>
+            {{ with .highlights }}
+              <ul class="grid gap-3 sm:grid-cols-3">
+                {{ range . }}
+                  <li class="border-border dark:border-darkmode-border border-l-2 pl-4 text-sm font-medium text-text-dark dark:text-white">
+                    {{ . | markdownify }}
+                  </li>
+                {{ end }}
+              </ul>
+            {{ end }}
+          </div>
+          <div class="lg:col-4">
+            <div class="mx-auto max-w-[340px]">
+              {{ partial "image" (dict "Src" .image "Alt" "Annette McHattie" "Loading" "eager" "Class" "rounded-md shadow-lg" "DisplayLG" "420x" "DisplayMD" "360x" "DisplaySM" "320x") }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  {{ end }}
+
+  {{ with .Params.portfolio }}
+    <section class="section-sm bg-gradient">
+      <div class="container">
+        <div class="row mb-10">
+          <div class="lg:col-7">
+            <h2 class="mb-4">{{ .title | markdownify }}</h2>
+            <p class="text-lg">{{ .description | markdownify }}</p>
+          </div>
+        </div>
+        <div class="row gy-4">
+          {{ range .items }}
+            <div class="md:col-4">
+              <article class="border-border dark:border-darkmode-border h-full rounded-md border bg-body p-6 dark:bg-darkmode-body">
+                <i class="{{ .icon }} mb-5 text-3xl text-primary"></i>
+                <h3 class="mb-3 text-h5">{{ .title | markdownify }}</h3>
+                <p>{{ .content | markdownify }}</p>
+              </article>
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+  {{ end }}
+
+  {{ with .Params.approach }}
+    <section class="section-sm">
+      <div class="container">
+        <div class="row items-start justify-between gy-5">
+          <div class="lg:col-5">
+            <h2 class="mb-4">{{ .title | markdownify }}</h2>
+            <p class="text-lg">{{ .content | markdownify }}</p>
+          </div>
+          <div class="lg:col-6">
+            <ol class="grid gap-4">
+              {{ range $i, $step := .steps }}
+                <li class="flex gap-4">
+                  <span class="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-white">
+                    {{ add $i 1 }}
+                  </span>
+                  <p class="pt-1.5 text-text-dark dark:text-white">
+                    {{ $step | markdownify }}
+                  </p>
+                </li>
+              {{ end }}
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  {{ end }}
+
+  {{ with .Params.creative }}
+    <section class="section-sm bg-gradient">
+      <div class="container">
+        <div class="row mb-10">
+          <div class="lg:col-7">
+            <h2 class="mb-4">{{ .title | markdownify }}</h2>
+            <p class="text-lg">{{ .description | markdownify }}</p>
+          </div>
+        </div>
+        <div class="row gy-5">
+          {{ range .items }}
+            <div class="md:col-6">
+              <article class="border-border dark:border-darkmode-border h-full overflow-hidden rounded-md border bg-body dark:bg-darkmode-body">
+                {{ partial "image" (dict "Src" .image "Alt" .title "Class" "w-full" "DisplayMD" "600x" "DisplaySM" "520x") }}
+                <div class="p-6">
+                  <h3 class="mb-3 text-h4">{{ .title | markdownify }}</h3>
+                  <p class="mb-5">{{ .content | markdownify }}</p>
+                  <a class="font-semibold text-primary" href="{{ .link | absURL }}">
+                    {{ .link_label }}
+                    <i class="fa fa-arrow-right pl-2"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+  {{ end }}
+{{ end }}

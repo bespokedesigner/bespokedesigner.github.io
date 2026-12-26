@@ -1,43 +1,58 @@
 ---
-# Banner
+# Portfolio home
 banner:
-  title: "Ghosts & Music"
-  content: |-
-    I write stories where ghosts follow melodies, where abandoned roads remember their dead, and where a college band accidentally becomes the centre of a haunting.
-    My main project is Kell & Co, a supernatural fiction series inspired by music, memory, trauma, and found family. I’m also a musician, and every piece I practice shapes how I write — from the smallest phrasing to the way I imagine the Veil.
-    Ghosts & Music is my creative home.
-    It’s where fiction and practice meet in the middle.
-
-  image: "/images/banner.png"
-  button:
+  eyebrow: "Graphic designer / product manager"
+  title: "Designing clear, useful digital experiences"
+  content: "I'm Annette McHattie, a graphic designer and product manager working across visual identity, user experience, content, and delivery. I bring structure to ambiguous ideas, turn strategy into polished interfaces, and help teams ship work that feels considered from first brief to final release."
+  image: "/images/annette-photo.png"
+  primary_button:
     enable: true
-    label: "Find Out More About Me"
+    label: "Start a conversation"
+    link: "/contact"
+  secondary_button:
+    enable: true
+    label: "About Annette"
     link: "/about"
+  highlights:
+    - "Brand and visual systems"
+    - "Product discovery and UX"
+    - "Roadmaps, delivery, and stakeholder alignment"
 
-# Features
-features:
-  - title: "My Piano Practice"
-    image: "/images/feature-piano-practice.png"
-    content: "Music shapes everything I create.
-    My piano journey runs alongside my writing, influencing the atmosphere, rhythm, and emotional tone of the Kell & Co world. I’m currently studying pieces like Sonatina in C and L’absque, building technique, confidence, and musical storytelling through daily practice.
+portfolio:
+  title: "Portfolio Focus"
+  description: "A professional practice shaped by design craft, product judgment, and a bias toward making complicated things easier to understand."
+  items:
+    - title: "Graphic Design"
+      content: "Identity, layout, digital graphics, and visual systems with an emphasis on clarity, tone, and consistency."
+      icon: "fa-regular fa-object-group"
+    - title: "Product Management"
+      content: "Discovery, prioritisation, roadmaps, requirements, and cross-functional delivery for digital products and services."
+      icon: "fa-regular fa-compass"
+    - title: "UX & Content"
+      content: "Information architecture, journeys, interface copy, and page structures that help people understand what to do next."
+      icon: "fa-regular fa-pen-to-square"
 
-    Here you’ll find updates on what I’m learning, how it inspires scenes in my stories, and how classical music weaves itself into the supernatural themes of Ghosts & Music."
-    bulletpoints:
-      - "How my piano work shapes the magic of Kell & Co."
-      - "Classical pieces inspiring supernatural stories."
-    button:
-      enable: true
-      label: "Follow the Practice Journey"
-      link: "/music/blog"
+approach:
+  title: "How I Work"
+  content: "I like work that has both a human pulse and a practical spine: understanding the user, finding the real problem, shaping the story, and then making the details line up."
+  steps:
+    - "Clarify the audience, goal, constraints, and decision points."
+    - "Shape the experience through sketches, flows, content, and visual direction."
+    - "Align the team around priorities, trade-offs, and what success looks like."
+    - "Refine the final experience so it feels coherent, polished, and usable."
 
-  - title: "Novel Writing"
-    image: "/images/feature-novel-writing.png"
-    content: "I’m currently writing Kell & Co, a supernatural coming-of-age series about ghosts, unfinished melodies, and the emotional fallout of opening the Veil. My writing blends character-driven fantasy with musical magic, friendship, trauma, humour, and the strange beauty of the unseen world."
-    bulletpoints:
-      - "Behind the scenes of Kell & Co — ghosts, music, the Veil."
-      - "Worldbuilding, updates, and short fiction."
-    button:
-      enable: true
-      label: "Enter the World of Kell & Co"
-      link: "/writing/kell-and-co"
+creative:
+  title: "Creative Work"
+  description: "Music and writing remain part of the site, now arranged as personal creative sections alongside the professional portfolio."
+  items:
+    - title: "Music"
+      image: "/images/feature-piano-practice.png"
+      content: "Piano practice notes, pieces in progress, and reflections on how music shapes creative thinking."
+      link_label: "Visit Music"
+      link: "/music"
+    - title: "Writing"
+      image: "/images/feature-novel-writing.png"
+      content: "Fiction, Story Grid notes, and the supernatural world of Kell & Co."
+      link_label: "Visit Writing"
+      link: "/writing"
 ---
