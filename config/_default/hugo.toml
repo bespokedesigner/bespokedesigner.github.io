@@ -79,12 +79,20 @@ target = 'assets/notwatching/hugo_stats.json'
 home = ["HTML", "RSS", "WebAppManifest", "SearchIndex"]
 
 
+############################# Security ###########################
+[security]
+[security.exec]
+allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
+
+
 ############################# Imaging ############################
 [imaging]
 # See https://github.com/disintegration/imaging
-# Default JPEG or WebP quality setting. Default is 75.
-quality = 80
 resampleFilter = "Lanczos"
+[imaging.jpeg]
+quality = 80
+[imaging.webp]
+quality = 80
 
 
 ############################ Caches ##############################
