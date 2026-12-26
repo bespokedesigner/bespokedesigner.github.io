@@ -5,7 +5,7 @@ date: 2026-12-26
 image: "/images/image-placeholder.png"
 author: "Annette McHattie"
 tags: ["story-grid", "scene"]
-draft: true
+draft: false
 ---
 
 ## Story Notes
