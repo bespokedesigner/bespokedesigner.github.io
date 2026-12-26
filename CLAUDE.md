@@ -6,7 +6,7 @@ Personal creative portfolio for Annette McHattie at https://annette.mchattie.net
 
 ## Tech Stack
 
-- **Hugo** 0.152.2 (extended), with Go modules
+- **Hugo** 0.173.1 (extended), with Go modules
 - **Theme:** Hugoplate (zeon-studio) — base at `themes/hugoplate/`, overridden in root `layouts/`
 - **CSS:** Tailwind CSS 4.x, built via Node/npm
 - **Formatting:** Prettier with `prettier-plugin-go-template` and `prettier-plugin-tailwindcss`
