@@ -7,3 +7,39 @@
     font-size: 20pt;
     margin: 8px auto 16px;
 }
+
+/* Story Grid annotation highlights (matching Google Docs feedback colours) */
+.sg-commandments {
+    background-color: #b3d9ff;
+    color: #1a1a1a;
+    padding: 0.05em 0.25em;
+    border-radius: 3px;
+}
+
+.sg-line-notes {
+    background-color: #ffffb3;
+    color: #1a1a1a;
+    padding: 0.05em 0.25em;
+    border-radius: 3px;
+}
+
+.sg-antagonist {
+    background-color: #ffc2c2;
+    color: #1a1a1a;
+    padding: 0.05em 0.25em;
+    border-radius: 3px;
+}
+
+.sg-protagonist {
+    background-color: #b3ffcc;
+    color: #1a1a1a;
+    padding: 0.05em 0.25em;
+    border-radius: 3px;
+}
+
+.sg-word-count {
+    background-color: #f0f0f0;
+    color: #1a1a1a;
+    padding: 0.05em 0.3em;
+    border-radius: 3px;
+}
