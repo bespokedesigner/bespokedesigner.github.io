@@ -2,7 +2,7 @@
 title: "The Abandoned Garden"
 description: "Tracking my progress through one of four Story Grid scenes — from first draft to most recent version."
 date: 2026-12-26
-image: "/images/image-placeholder.png"
+image: "/images/the-abandoned-garden.jpg"
 author: "Annette McHattie"
 tags: ["story-grid", "scene"]
 draft: false
