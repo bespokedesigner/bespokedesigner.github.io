@@ -1,7 +1,7 @@
-<div class="bg-body dark:bg-darkmode-body p-2 border border-gray-200 rounded-lg">
+<div class="bg-body dark:bg-darkmode-body p-2 border border-gray-200 rounded-lg h-full flex flex-col">
   {{ $image:= .Params.image }}
   {{ if $image }}
-    {{ partial "image" (dict "Src" $image "Context" .Page "Alt" .Title "Class" "mb-6 w-full rounded") }}
+    {{ partial "image" (dict "Src" $image "Context" .Page "Alt" .Title "Class" "mb-6 w-full aspect-video object-cover rounded") }}
   {{ end }}
   <h4 class="mb-3">
     <a href="{{ .RelPermalink }}">
@@ -30,8 +30,8 @@
       </li>
     </ul>
   {{ end }}
-  <p class="mb-6">{{ .Summary | plainify }}</p>
-  <a class="btn btn-outline-primary btn-sm" href="{{ .RelPermalink }}">
+  <p class="mb-6 line-clamp-3">{{ .Summary | plainify }}</p>
+  <a class="btn btn-outline-primary btn-sm mt-auto self-start" href="{{ .RelPermalink }}">
     {{ T "read_more" }}
   </a>
 </div>

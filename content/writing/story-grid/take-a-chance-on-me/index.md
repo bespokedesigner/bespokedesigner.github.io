@@ -1,6 +1,7 @@
 ---
 title: "Take a Chance on Me"
 description: "Tracking my progress through one of four Story Grid scenes — from first draft to most recent version."
+summary: "Story Notes Add your overall notes about this scene here: what it needs to do, the genre conventions, the value shift, obligatory moments, etc."
 date: 2026-03-08
 image: "/images/image-placeholder.png"
 author: "Annette McHattie"
