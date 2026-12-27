@@ -1,6 +1,7 @@
 ---
 title: "Breakfast"
 subtitle: "2024"
+weight: 7
 description: "In the stark rehab dining hall, a cryptic text, Decker's arrival, and a sudden spectral storm pull Kell between Ethan and his past."
 date: 2026-12-27
 image: "/images/breakfast.jpg"

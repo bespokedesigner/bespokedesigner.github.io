@@ -1,6 +1,7 @@
 ---
 title: "The Ghost Tour"
 subtitle: "2024"
+weight: 2
 description: "Kell leads a misty ghost tour through the city alleyways — until a fake Foreseer and his rival Decker push him toward the haunted house."
 date: 2026-12-27
 image: "/images/the-ghost-tour.jpg"

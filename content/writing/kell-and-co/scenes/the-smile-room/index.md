@@ -1,6 +1,7 @@
 ---
 title: "The Smile Room"
 subtitle: "2024"
+weight: 8
 description: "Inside the sterile teal-green therapy room, threatening texts from Kell's father trigger memories of his mother and stir the ghosts around him."
 date: 2026-12-27
 image: "/images/the-smile-room.jpg"

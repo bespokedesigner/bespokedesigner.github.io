@@ -1,6 +1,7 @@
 ---
 title: "The Nightmare"
 subtitle: "2024"
+weight: 6
 description: "Haunted by a nightmare of his father and ancestral spirits, Kell wakes to Ethan's steady presence — and an old MP3 player loaded with familiar songs."
 date: 2026-12-27
 image: "/images/the-nightmare.jpg"

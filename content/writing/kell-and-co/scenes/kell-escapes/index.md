@@ -1,6 +1,7 @@
 ---
 title: "Kell Escapes"
 subtitle: "2024"
+weight: 11
 description: "Slipping out of the rehab center into the night, Kell stumbles upon the site of his mother's tragedy — and an ambush in the dark alleys."
 date: 2026-12-27
 image: "/images/kell-escapes.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "Entering Rehab"
 subtitle: "2024"
+weight: 5
 description: "Through a biting snowstorm, Kell and Ethan arrive at a looming Victorian Gothic rehabilitation center watched over by quiet Victorian spirits."
 date: 2026-12-27
 image: "/images/entering-rehab.jpg"

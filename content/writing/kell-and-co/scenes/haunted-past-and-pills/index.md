@@ -1,6 +1,7 @@
 ---
 title: "Haunted Past and Pills"
 subtitle: "2024"
+weight: 12
 description: "Lost in the forbidden wing of the old Kirkbride asylum, Kell confronts triggering memories, Decker, and a collapsing ceiling."
 date: 2026-12-27
 image: "/images/haunted-past-and-pills.jpg"
