@@ -1,6 +1,8 @@
 ---
 title: "The Abandoned Garden"
+subtitle: "2026"
 description: "Tracking my progress through one of four Story Grid scenes — from first draft to most recent version."
+summary: "The iron gate groaned with a sudden, violent screech as it was wrenched off its rusted hinges. The brutal rhythm of heavy footsteps accelerated across the concrete floor."
 date: 2026-12-26
 image: "/images/the-abandoned-garden.jpg"
 author: "Annette McHattie"

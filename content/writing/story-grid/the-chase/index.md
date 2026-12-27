@@ -1,8 +1,10 @@
 ---
 title: "The Chase"
+subtitle: "2026"
 description: "Tracking my progress through one of four Story Grid scenes — from first draft to most recent version."
+summary: "I run into a narrow tunnel as rotten beams groan behind me, ready to collapse. The ceiling sheds dust in thin, trembling streams above me. The air thickens, heavy with rot and damp earth."
 date: 2026-03-08
-image: "/images/image-placeholder.png"
+image: "/images/the-chase.jpg"
 author: "Annette McHattie"
 tags: ["story-grid", "scene"]
 draft: false

@@ -1,8 +1,10 @@
 ---
 title: "Compromising Position"
+subtitle: "2026"
 description: "Tracking my progress through one of four Story Grid scenes — from first draft to most recent version."
+summary: "A spider crawled over a photo of her and her dad when she was younger. Hair in pigtails, her dad lifting her in the air. She watched it crawl and took a drag on her cigarette. The workshop door creaked open."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/compromising-position.jpg"
 author: "Annette McHattie"
 tags: ["story-grid", "scene"]
 draft: false

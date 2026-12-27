@@ -1,9 +1,10 @@
 ---
 title: "Take a Chance on Me"
+subtitle: "2026"
 description: "Tracking my progress through one of four Story Grid scenes — from first draft to most recent version."
-summary: "Story Notes Add your overall notes about this scene here: what it needs to do, the genre conventions, the value shift, obligatory moments, etc."
+summary: "I need to say goodbye to something I could never have. I leave tomorrow to honour the betrothal and save my family. The rink is exactly as I left it. He is behind the counter."
 date: 2026-03-08
-image: "/images/image-placeholder.png"
+image: "/images/take-a-chance-on-me.jpg"
 author: "Annette McHattie"
 tags: ["story-grid", "scene"]
 draft: false
