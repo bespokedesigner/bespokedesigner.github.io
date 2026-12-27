@@ -3,7 +3,7 @@ title: "The Music Room"
 subtitle: "2025"
 description: "Among the soot and ruins of the music room, Kell faces St. Mark's Eve with Ethan and Decker — and a price on his head."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/the-music-room.jpg"
 author: "Annette McHattie"
 tags: ["kell-and-co", "scene"]
 draft: false

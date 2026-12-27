@@ -3,7 +3,7 @@ title: "The Ghost Tour"
 subtitle: "2025"
 description: "Kell leads a misty ghost tour through the city alleyways — until a fake Foreseer and his rival Decker push him toward the haunted house."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/the-ghost-tour.jpg"
 author: "Annette McHattie"
 tags: ["kell-and-co", "scene"]
 draft: false
