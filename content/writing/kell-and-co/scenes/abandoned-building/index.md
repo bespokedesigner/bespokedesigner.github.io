@@ -4,7 +4,7 @@ subtitle: "2025"
 weight: 13
 description: "Disoriented in the decaying ruins of an abandoned building, Kell encounters restless ghosts while Ethan tries to ground him."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/abandoned-building.jpg"
 author: "Annette McHattie"
 tags: ["kell-and-co", "scene"]
 draft: false
@@ -54,26 +54,4 @@ What’s wrong
 
 I reached into my pocket, took out those pills. I looked at them. I was sick of always drowng in the sea of emotions. I didn’t want to feel anything anymore. D: What are you running from? 
 
-and swallowed them. Hoping they would numb the chos in my head. 
-
-**Research**
-
-Emerge from the darkness into the light - Beethoven 
-
-Asylum explore
-
-Curved ceiling documents inventory the quiet, the almost quiet, the agitated, the sick and weak groups they would spit people in. Sound proof booths did they lock people in. First creepy wheelchair. X-rays of a skull. High ceilings. Cobwebs hanging from the ceiling. Lights are on in one part. In one of the rooms there are cut outs of letters in a strange language. A part from the word suicide. Weird. Maybe the rooms can pull Kell in. there were kids bikes frozen in time . Child restraining seat. Sinister vibe to it. Doors with the portals. Metal frame beds against tall arched windows. Ivy climbing up the windows in the middle of the room. Ghost children good at leaving their bikes in the middle of the hallway for great pics. Windows heavy in a curtain of cobwebs. Walked in another room and found a bed with a skeleton. Made me jump till I realised it was fake. Someone had tried to put together a person using some real bones and an oxygen mask form the nursing training supples. This room was littered with Bottles of medicine and needles. Drained fluids from your chest with this machine. Basement light flickering on and off beckoning us to come down. Broken glass everywhere. Mould and water damage. Smell of mould? A chair in an empty room full of griffetti. Section burned down and can still smell the chard word. Don’t dare open, zombies inside was spray painted,on the doors. There was a tunnel. Hear a lot of water flowing up ahead. Maintenance room with a spiral staircase. A recent paint can with paint was laying on the floor. The,pint was still wet. Someone had been down here recently. leading down to the basement. A number of bodies were hanging from their necks attached to the ceiling. touches one of them and sees their death and what happened to them. exit signs are on but fluorescent lights are burning out slowly. Walking through water when electrics are humming not the best idea. Bed with restraints on it. Yellow tiles and blue paint,on the door frames. the door to the next room was gaffer taped shut. Lab with granite counter tops. Dentist chair. Natural decay.older chair turned on. The chair goes up as the power comes on and makes them jump. That’s crazy. Where’s the power? The lights don’t work but the chair does. There was a huge wide drawer labelled lozenges. Experimentation on patients. Old computors, cheques from the research foundation. A set,of suitcases, complimentary tones. Piano and chairs in another room.fire alarm could only be operated with a key that way patients couldn’t pull it. Needles and slides, lab equipment. a computer is on with the sound, the fan. Give the computer a reboot. Windows 98. Files on the desktop, left a guest log, copied and pasted each letter from an email found as keyboard does not work. A metal frame bed next to a set of old mechical weighing scales. a photo stimulator. A sound proof booth with a chair inside. Harmonic distortion equipment. Tape storage discs. A polygraph machine. A room full of polygraph machines. Research. incandescent lights. Medical equipment at least 50 years old. Shall I ring the bell. Please don’t. Hear buzzing. Doctors dressing room. Big room with green tiles and green paint. One operation chair under a large round Operation light. All supplies are still here. Decayed. Laborotomy. AC is on. yellow bathroom tiles. Day rooms always on the end of the wings. Patients would hang out when not in rooms. Chicken wire doors.ceiling caved in. Mould around the edges of the [illows. Cheques tilling. Entire window and frame blown out. Blood culture bottles. Chair with three legs. Grates on the windows. An open window with a white curtain blowing in the gentle breeze. Caged stairwell. A bird soaked outside.
-
-A window collasping because a stump of a tree had begun to grow though it.
-
-ghost tours of the abandoned par 
-
-are you ready to be a hero? 
-
-I said no
-
-bit your eyes were screaming yes
-
-you really can talk to the dead
-
-students calling the dead, the dead became trapped
+and swallowed them. Hoping they would numb the chos in my head.

@@ -111,7 +111,3 @@ I hesitated, the weight of our situation settling back on my shoulders. We were 
 Ethan pushed the door open, and we stepped through, leaving the safety of the dimly lit hallway behind. The room beyond was shrouded in darkness, the air thick with the scent of decay and old secrets. As Ethan’s flashlight pierced the gloom, revealing the room’s contents, we knew our journey was only just beginning.
 
 Our banter might have been a shield against the fear, a way to forge ahead despite the unknowns that lay in wait. But as we delved deeper into the heart of the asylum, I couldn’t shake the feeling that we were walking into the mouth of a beast, one that had been waiting patiently for us to enter its lair.
-
-Inspiration
-
-Gym and a theater, corridors are bright the place was a maze of corridors with old vintage jans old Victorian photos of nurses on the wall, courtyard inbetteen the buildings medication storage that is easy togetto there are labs on site, bootleg movies. Operating rooms with green tiles, green is the opposite to red. Sun is low on the sky casting shadows. Memories of people lung and abig activity room and a lunchroom as we walk through the wards, my sight turns blue in the small ghosts of troubled kids. Which ward are we in. Different families different things to do-thebuilding had is floors.There was a suicide fence around the outside of the building. The fog covered the spires. Caged covered balcanaries the something the walking dead.

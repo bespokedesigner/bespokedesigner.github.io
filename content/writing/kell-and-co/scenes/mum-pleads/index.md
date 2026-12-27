@@ -4,7 +4,7 @@ subtitle: "2025"
 weight: 16
 description: "In a frostbound vision of his abandoned ivy-covered home, Kell discovers blue forget-me-nots blooming on the frozen floor."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/mum-pleads.jpg"
 author: "Annette McHattie"
 tags: ["kell-and-co", "scene"]
 draft: false

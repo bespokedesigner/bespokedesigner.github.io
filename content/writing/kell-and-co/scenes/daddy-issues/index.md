@@ -4,7 +4,7 @@ subtitle: "2025"
 weight: 15
 description: "Waking from a terrifying vision of his mother’s voice, Kell finds Ethan shuffling Tarot cards — and a question he cannot avoid."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/daddy-issues.jpg"
 author: "Annette McHattie"
 tags: ["kell-and-co", "scene"]
 draft: false

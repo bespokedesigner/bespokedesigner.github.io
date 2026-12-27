@@ -4,7 +4,7 @@ subtitle: "2025"
 weight: 17
 description: "After a violent confrontation at home and a chilling vision of his own death ten minutes away, Kell flees into the moonlit streets."
 date: 2026-12-27
-image: "/images/image-placeholder.png"
+image: "/images/attack-by-father.jpg"
 author: "Annette McHattie"
 tags: ["kell-and-co", "scene"]
 draft: false
