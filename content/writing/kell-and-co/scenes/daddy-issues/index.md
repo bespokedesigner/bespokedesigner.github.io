@@ -1,6 +1,6 @@
 ---
 title: "Daddy Issues"
-subtitle: "2024"
+subtitle: "2025"
 weight: 15
 description: "Waking from a terrifying vision of his mother’s voice, Kell finds Ethan shuffling Tarot cards — and a question he cannot avoid."
 date: 2026-12-27

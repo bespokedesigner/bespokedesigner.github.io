@@ -1,6 +1,6 @@
 ---
 title: "Attack by Father"
-subtitle: "2024"
+subtitle: "2025"
 weight: 17
 description: "After a violent confrontation at home and a chilling vision of his own death ten minutes away, Kell flees into the moonlit streets."
 date: 2026-12-27

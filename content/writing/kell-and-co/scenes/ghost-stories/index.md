@@ -1,6 +1,6 @@
 ---
 title: "Ghost Stories"
-subtitle: "2024"
+subtitle: "2025"
 weight: 14
 description: "Trapped inside the crumbling corridors after dark, Kell, Ethan, and Decker trade ghost stories as something unseen closes in."
 date: 2026-12-27

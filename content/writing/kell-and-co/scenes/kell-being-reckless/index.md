@@ -1,6 +1,6 @@
 ---
 title: "Kell Being Reckless"
-subtitle: "2024"
+subtitle: "2025"
 weight: 10
 description: "Racing through the city streets haunted by his mother's ghost, Kell orders his friends out of the car before hurtling toward a crash."
 date: 2026-12-27

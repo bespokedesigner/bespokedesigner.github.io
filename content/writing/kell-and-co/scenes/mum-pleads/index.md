@@ -1,6 +1,6 @@
 ---
 title: "Mum Pleads"
-subtitle: "2024"
+subtitle: "2025"
 weight: 16
 description: "In a frostbound vision of his abandoned ivy-covered home, Kell discovers blue forget-me-nots blooming on the frozen floor."
 date: 2026-12-27

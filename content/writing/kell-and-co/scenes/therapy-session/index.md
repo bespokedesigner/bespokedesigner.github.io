@@ -1,6 +1,6 @@
 ---
 title: "Therapy Session"
-subtitle: "2024"
+subtitle: "2025"
 weight: 9
 description: "A group therapy prompt sparks tension between Ethan and Decker before a chilling text from Kell's father drives him out into the night."
 date: 2026-12-27

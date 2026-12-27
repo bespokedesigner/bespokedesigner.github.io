@@ -1,6 +1,6 @@
 ---
 title: "Abandoned Building"
-subtitle: "2024"
+subtitle: "2025"
 weight: 13
 description: "Disoriented in the decaying ruins of an abandoned building, Kell encounters restless ghosts while Ethan tries to ground him."
 date: 2026-12-27

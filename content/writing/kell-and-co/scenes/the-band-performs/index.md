@@ -1,6 +1,6 @@
 ---
 title: "The Band Performs"
-subtitle: "2024"
+subtitle: "2025"
 weight: 4
 description: "Kell takes the stage at a dimly lit bar where every chord stirs the Veil — drawing spirits and risking discovery by the council."
 date: 2026-12-27
