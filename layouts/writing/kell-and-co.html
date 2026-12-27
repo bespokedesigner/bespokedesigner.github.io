@@ -1,0 +1,45 @@
+{{ define "main" }}
+  {{ partial "page-header" . }}
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="gx-5">
+          <div class="content">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+
+      <!-- Character Profiles -->
+      {{ with .RegularPages }}
+        <div class="mt-10">
+          <h3 class="mb-6">Character Profiles</h3>
+          <div class="row">
+            {{ range . }}
+              <div class="md:col-4 mb-14">
+                {{ partial "components/blog-card" . }}
+              </div>
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+
+      <!-- Scenes -->
+      {{ with .GetPage "scenes" }}
+        {{ with .RegularPagesRecursive }}
+          <div class="mt-6">
+            <h3 class="mb-6">Scenes</h3>
+            <div class="row">
+              {{ range . }}
+                <div class="md:col-4 mb-14">
+                  {{ partial "components/blog-card" . }}
+                </div>
+              {{ end }}
+            </div>
+          </div>
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+{{ end }}
