@@ -23,7 +23,7 @@ On the grounds of the estate stood a chapel. It lay in ruins, but it was the spo
 
 “Why have you stopped moving? "
 
-“…….” A rush of memories screamed through me, taking no prisoners. It was hard to breathe and collect my thoughts to form actual words. “Kell, god <span class="sg-line-notes">dang</span> it. Talk to me. What are you seeing?”
+“…….” A rush of memories screamed through me, taking no prisoners. It was hard to breathe and collect my thoughts to form actual words. “Kell, god dang it. Talk to me. What are you seeing?”
 
 “…….”
 
@@ -37,7 +37,7 @@ On the grounds of the estate stood a chapel. It lay in ruins, but it was the spo
 
 “…….”
 
-“Kell, god <span class="sg-line-notes">dang</span> it. Talk to me,”
+“Kell, god dang it. Talk to me,”
 
 “Sorry.” Another long breath. “Sometimes it’s worse than I let on,”
 
@@ -51,17 +51,17 @@ FF: “I was there that night. I have the gift. I am a true Foreseer and one of 
 
 “The rumours are true, (name) we all knew and trusted, he did it, he killed those people in cold blood, it was a slaughter, my dearies. I never heard the screams, he cut their throats before they even had a chance.” The crowd gasped and some of them started to cry remembering their loved ones. “Whilst this was happening, the younger boy was taken to that building over there” She pointed and my gaze also focused on that derelict building that was called The Barns and my whole body shivered forcing back the nightmares.
 
-“The things they did to him were unspeakable. They had him for hours before he escaped. He was always such a beautiful boy. He survived of course but now only the shadows cling to him and the only time you will see him is if you were now a <span class="sg-line-notes">Foldtold</span>. He took up his father’s mantle, their bloodline once so pure is now steeped in darkness. Like all those who’ve not brought an accounting, he was cast out of society, living on the streets to survive, he was responsible for destroying magic. It’s such a shame my dearies.”
+“The things they did to him were unspeakable. They had him for hours before he escaped. He was always such a beautiful boy. He survived of course but now only the shadows cling to him and the only time you will see him is if you were now a Foldtold. He took up his father’s mantle, their bloodline once so pure is now steeped in darkness. Like all those who’ve not brought an accounting, he was cast out of society, living on the streets to survive, he was responsible for destroying magic. It’s such a shame my dearies.”
 
 When I couldn’t sort through my emotions, (emotion) my magic was more then unstable but I didn’t care, I put my hand down to the ground to steady myself, but the earth responded and the vines of the dead weeds began to grow as they reached and wrapped around her legs. After failing to kick them off she lost her balance and fell to the ground with a thump. My shadows flung themselves around her and the icy ghouls braced themselves for a soul sucking supper.
 
 I called over to her, “Like you say, I have the gift too”
 
-“God <span class="sg-line-notes">dang</span> it!” I heard Ethan’s annoyed voice. Her eyes grew wide as she realised who I was and her face went a deep shade of colour.
+“God dang it!” I heard Ethan’s annoyed voice. Her eyes grew wide as she realised who I was and her face went a deep shade of colour.
 
 “And I FORESEE a death in your future within the next hour.” Her face went pale. “I FORESEE you choking on all these fake stories you keep spreading about me and mine.” I threw up my hands in frustration and let her go.
 
-“Calm the <span class="sg-line-notes">dang</span> down will you” Ethan said in his concerned voice. I took a deep breath and walked away, retracting my shadows. I couldn’t do anything about the weeds, she would have to fight her own way out. To hell with her fake stories, to hell with my attackers, to hell with the rumours of my father and all the other details that people got wrong about that night. “Don’t make me come down there.” We didn’t deal with emotions well. Ethan’s instinct was to knife anything in sight. Mine was to hide behind the changing of subjects until I could focus on something else. I wasn’t the only survivor that night. Ethan had been there, too. He protected me from an early age. I owed my life to him.
+“Calm the dang down will you” Ethan said in his concerned voice. I took a deep breath and walked away, retracting my shadows. I couldn’t do anything about the weeds, she would have to fight her own way out. To hell with her fake stories, to hell with my attackers, to hell with the rumours of my father and all the other details that people got wrong about that night. “Don’t make me come down there.” We didn’t deal with emotions well. Ethan’s instinct was to knife anything in sight. Mine was to hide behind the changing of subjects until I could focus on something else. I wasn’t the only survivor that night. Ethan had been there, too. He protected me from an early age. I owed my life to him.
 
 “I hate FAKE foreseers.”
 
@@ -69,7 +69,7 @@ I called over to her, “Like you say, I have the gift too”
 
 “She’s a FAKE foreseer, Ethan,”
 
-“Am still god <span class="sg-line-notes">dang</span> aware.”
+“Am still god dang aware.”
 
 “Look, I know you don’t want to be here. But you have a job to do.”
 
@@ -91,7 +91,7 @@ When I came too, I was on the wet ground, my clothes in tatters. They looked as 
 
 “Where’s my coffee?” I whispered, confused, whilst slowly coming to my senses.
 
-“What the god <span class="sg-line-notes">dang</span> … "
+“What the god dang … "
 
 There was a pain in my throat. I spat out dirt, my head groggy.
 
@@ -101,7 +101,7 @@ There was a pain in my throat. I spat out dirt, my head groggy.
 
 “Oh,”
 
-“What the god <span class="sg-line-notes">dang</span> is Oh..”
+“What the god dang is Oh..”
 
 “I may have reached for some other …. magic,”
 
@@ -115,4 +115,4 @@ I heard him take in a deep breath, but before he could say anything ..
 
 the mansion - the music room - memories of his mother - the ceremony fast approaching - getting the names was only the first stage - sending them to where they needed to be - well that was a whole different ball game - and one I had yet to do in the absence of my mother.
 
-I then prepared myself for this year’s <span class="sg-line-notes">Foretold’s</span> to descend on me as I began to prey to someone else’s god, hoping with everything I held dear that the rumours I had heard were not true and that my search could continue for my mother. The other magic I had reached for always had consequences and it would come back two-fold usually when things were looking up. I pressed pause on that particularly trail of thought and stumbled as I brushed myself down and fought the dizziness that threatened to over come me.
+I then prepared myself for this year’s Foretold’s to descend on me as I began to prey to someone else’s god, hoping with everything I held dear that the rumours I had heard were not true and that my search could continue for my mother. The other magic I had reached for always had consequences and it would come back two-fold usually when things were looking up. I pressed pause on that particularly trail of thought and stumbled as I brushed myself down and fought the dizziness that threatened to over come me.

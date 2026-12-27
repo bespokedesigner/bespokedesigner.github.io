@@ -11,7 +11,7 @@ draft: false
 
 When I look out across the music room, it feels like I am peering into the depths of my own fragmented soul. As sunlight fades, casting long shadows through the collapsed roof, a stark reminder of the upheaval that followed my father’s arrest. I find solace at the grand piano, brushing away layers of soot and ash. My fingers trace the familiar keys, coaxing out a melody that feels more like a haunting echo of memories long buried in the recesses of my mind. These memories, shackled and weighted, yearn to be lost in the murky depths of forgetfulness.
 
-Starting with tomorrow’s ceremony, I am duty-bound to reclaim the role my mother once held among the founding houses. Despite their attempts to sideline me. I am dedicated to restoring our family’s <span class=\"sg-line-notes\">honor</span>. I will ensure that the restless spirits find peace beyond the veil.
+Starting with tomorrow’s ceremony, I am duty-bound to reclaim the role my mother once held among the founding houses. Despite their attempts to sideline me. I am dedicated to restoring our family’s honor. I will ensure that the restless spirits find peace beyond the veil.
 
 Each note I played revived the chaos: roaring flames and her last screams echoed, blurring into the shadows that danced on the walls. I could sense the ghosts drawing near. My vision shifted to misty blues as the melody I played summoned ghostly silhouettes that danced along the crumbling walls. Their movements were desperate and erratic, the motions of spirits trapped between worlds—spirits I was duty-bound to aid.
 
@@ -33,7 +33,7 @@ I hear someone outside. With each beat, my heart pounds in my chest. My eyes dar
 
 “You’ve just woken up from a traumatic experience that nearly killed you.”
 
-Ethan’s gaze hardened as he noticed the cheap bottle of beer and the small pot of pills by my side. “You’re not fine, Kellin,” he said, his voice low and tinged with frustration. I forced a tight smile, brushing off his concern with a <span class=\"sg-line-notes\">practiced</span>ease that felt more hollow each time I summoned it. “Really, I’m fine,” I insisted, my voice barely a whisper as I avoided his eyes. The words felt like shards in my mouth, brittle and sharp, as if saying them could somehow make them true. But inside, a storm raged—a tumult of fear and defiance so intense it threatened to consume me. Yet, I couldn’t let Ethan see that; I couldn’t afford the luxury of vulnerability, not when so much was at stake.
+Ethan’s gaze hardened as he noticed the cheap bottle of beer and the small pot of pills by my side. “You’re not fine, Kellin,” he said, his voice low and tinged with frustration. I forced a tight smile, brushing off his concern with a practicedease that felt more hollow each time I summoned it. “Really, I’m fine,” I insisted, my voice barely a whisper as I avoided his eyes. The words felt like shards in my mouth, brittle and sharp, as if saying them could somehow make them true. But inside, a storm raged—a tumult of fear and defiance so intense it threatened to consume me. Yet, I couldn’t let Ethan see that; I couldn’t afford the luxury of vulnerability, not when so much was at stake.
 
 “Kell, am so sorry about …”
 
@@ -57,7 +57,7 @@ Decker leaned in closer, his voice dropping to a harsh whisper that mirrored the
 
 My heart sank, an icy dread settling over me. A shiver traced my spine, memories of chains and chilling incantations flooding back. ‘Not again,’ I thought, the fear not just of being hunted, but of enduring once more what I barely survived. The torn posters in my hands suddenly felt incredibly foolish—a reckless move that now seemed like a beacon for those hunting me. “How much?” I asked, not sure I wanted to know the answer.
 
-“Enough to ensure they won’t stop looking,” Decker replied grimly. “Enough that no place is truly safe <span class=\"sg-line-notes\">anymore</span>. We need to be smarter, Kell. More cautious.”
+“Enough to ensure they won’t stop looking,” Decker replied grimly. “Enough that no place is truly safe anymore. We need to be smarter, Kell. More cautious.”
 
 Ethan’s face hardened, his jaw clenching. “I will do whatever it takes to keep you safe,” he whispered quietly, promising to protect me at all costs.
 
@@ -65,14 +65,14 @@ I took a deep breath, the weight of my responsibility anchoring me despite the f
 
 Ethan’s words cut through the chill of the room, lingering in the air like the echo of a long-forgotten hymn. I could feel the weight of his gaze, heavy with worry, and Decker’s too, their presence a stark contrast to the isolation that had become my constant companion.
 
-I glanced at the crumbling walls, the shadowed corners where spirits murmured of unrest. “You might be right,” I admitted, the words tasting bitter as they left my lips. Waiting, or delaying the inevitable, seemed like a luxury I couldn’t afford. Not with her spirit possibly wandering lost, waiting for me to <span class=\"sg-line-notes\">fulfill</span> my promise.
+I glanced at the crumbling walls, the shadowed corners where spirits murmured of unrest. “You might be right,” I admitted, the words tasting bitter as they left my lips. Waiting, or delaying the inevitable, seemed like a luxury I couldn’t afford. Not with her spirit possibly wandering lost, waiting for me to fulfill my promise.
 
 I looked down at the tendrils of black vines recoiling into the shadows, my powers retreating as if regarding my friend’s concern. My gaze settled on the cracked surface of the piano, where dust had settled over the keys, a thin veil over the instrument that had once filled the room with melodies. “But waiting isn’t an option—not for me, not this year.”
 
 
 The image of my mother, her smile forever captured in a half-burnt photograph on the wall, seemed to pierce through the haze of my grief. She had always been the stronger one, her spirit now a beacon guiding me. “She’s waiting for me, just beyond the veil. And I can’t let her wander alone.”
 
-Ethan stepped forward, his hand warm on my shoulder—a stark reminder of the living world. “Then we do this together,” he said, his voice resolute. “We’ll help you prepare. Tonight, we train. Tomorrow, we face whatever comes. But you’re not alone in this—not <span class=\"sg-line-notes\">anymore</span>.”
+Ethan stepped forward, his hand warm on my shoulder—a stark reminder of the living world. “Then we do this together,” he said, his voice resolute. “We’ll help you prepare. Tonight, we train. Tomorrow, we face whatever comes. But you’re not alone in this—not anymore.”
 
 A sudden calm settled over the room, as if the very spirits were holding their breath, listening. I nodded, a flicker of relief igniting in my chest. “Together,” I echoed, feeling the strength of their solidarity bolstering my resolve. For the first time in months, the weight on my shoulders felt shared.
 

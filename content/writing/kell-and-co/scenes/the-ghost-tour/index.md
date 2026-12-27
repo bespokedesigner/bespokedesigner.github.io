@@ -15,7 +15,7 @@ As the dense mist enveloped the narrow street, I led my ghost tour through the d
 
 “It’s a shortcut,” I shouted back. We were just turning a corner when I heard “Down there, my dears”. A female figure points towards the distance. Towards my past, towards the night that people won’t let fudging die.
 
-**The Fake <span class=\"sg-line-notes\">Forseer</span>**
+**The Fake Forseer**
 
 “I was there that night. I have the gift. I am a true Foreseer and one of the best our city has. I was the one who foretold it, my dears, a Blake would die on this very night. Not only did I see it, I’ve spoken to those poor tortured souls who want us to bring an accounting. So their lives were not lost in vain, my dearies”. The shadows that clung to me reached for her. The overgrown weeds started to grow and wrap around her stupid high heels. My darkened energy was a beacon for the darkly coloured ghouls and wraiths nearby. Voices of the other world chanted in the hope of their next supper, and they moved closer. If there was one thing that annoyed me in this world, it was FAKE foreseers with all their lies and nonsense predictions. I felt the cold freezing my blood, my breath crystallising in front of me and my thoughts growing dark.
 
@@ -101,7 +101,7 @@ you’re on your own.”
 
 “Kell, I don’t have a good feeling about this. Am not gonna watch you self destruct again. I can’t.”
 
-“Stop overthinking. Just live in the moment” I say moving faster to reach up to the wondering group. “Nothing is ever fine when you’re near this <span class=\"sg-line-notes\">goddam</span> house,” he says
+“Stop overthinking. Just live in the moment” I say moving faster to reach up to the wondering group. “Nothing is ever fine when you’re near this goddam house,” he says
 
 “OK, folks. Looks like we’ve got some competition.” The group looked behind them.
 
@@ -119,7 +119,7 @@ I wonder around the new comers looking at them and their niceties. They seemed n
 
 “Good grieve, stop giving away the ending already. ?”
 
-“<span class=\"sg-line-notes\">Whats</span> up Kell? You unable to tell this story or is what you say true?” His calculating grey eyes marked him as someone who thrived on attention and competition. “Is the story a little too close to home” he whispered to me as I watched to see if any of the group had over heard that tiny detail.
+“Whats up Kell? You unable to tell this story or is what you say true?” His calculating grey eyes marked him as someone who thrived on attention and competition. “Is the story a little too close to home” he whispered to me as I watched to see if any of the group had over heard that tiny detail.
 
 “Nope, I just thought it be funny if something happened to you this time.”
 
@@ -129,7 +129,7 @@ The two groups were merging and being polite to one another, but you could tell 
 
 The crowd all looked at nervously at me, wanting to know the full story. But that was for another time.
 
-“Kell, please, am a <span class=\"sg-line-notes\">skeptic</span>. There’s no such thing as ghosts.”
+“Kell, please, am a skeptic. There’s no such thing as ghosts.”
 
 “Famous last words,” Ethan sighed, joining me to stand beside Decker.
 
@@ -145,13 +145,13 @@ The crowd all looked at nervously at me, wanting to know the full story. But tha
 
 “Rolls of the tongue easier I guess” Decker agreed.
 
-“Exactly! It adds a certain… <span class=\"sg-line-notes\">je</span> <span class=\"sg-line-notes\">ne</span> <span class=\"sg-line-notes\">sais</span> <span class=\"sg-line-notes\">quoi</span> to the impending doom” I say punching the air.
+“Exactly! It adds a certain… je ne sais quoi to the impending doom” I say punching the air.
 
 He took a long pause and moved his hand through his slick black hair before gesturing to the newly merged group. “Now that’s decided,” He motions for the groups to get closer.
 
-“Come close folks. This one is a very tragic story indeed and centres around a family who moved in around <span class=\"sg-line-notes\">xxxx</span>. “The family had three small boys …”
+“Come close folks. This one is a very tragic story indeed and centres around a family who moved in around xxxx. “The family had three small boys …”
 
-“You’re starting with the most recent story. Really! Where’s the <span class=\"sg-line-notes\">buildup</span>? Where’s the setting of the time and the atmosphere?” I say, heckling him. “Would you like to tell it, or I say again, are the rumours true? That you’ve blocked out most of it?”
+“You’re starting with the most recent story. Really! Where’s the buildup? Where’s the setting of the time and the atmosphere?” I say, heckling him. “Would you like to tell it, or I say again, are the rumours true? That you’ve blocked out most of it?”
 
 The Bell Witch - Colby and Sam. Intro from Kell.
 
@@ -183,7 +183,7 @@ I walked over to stand next to Decker and took up the story.
 
 Just beyond Ethan, in the hazy glow of the lamp and the mist, I saw it – a shadow figure, eyes filled with the sorrow and warning. My breath caught in my throat, and I glanced away, unwilling to acknowledge it’s presence. My heart raced as I heard the sweet melody of music coming from the window calling to me. Ethan appeared out of the mist, his eyes wide with urgency. He placed a steadying hand on my shoulder, and as if by some unseen force, the lamp flickered back to life and the mist dissipated. The brief illumination did little to dispel the growing sense of dread that this building had over me. Ethan and Decker both looked at me. Whilst Decker was showing me how smug he could be, Ethan knew something was going on with me, he gave me time to get my shit together and took up the story.
 
-“The family sought advice from the town. But the town didn’t believe them and instead it peaked their curiosity. People would show up at the house just to witness it. Then one night a <span class=\"sg-line-notes\">skeptic</span> was beaten to the ground and left bloody.” He takes a deep breath and looks at Decker, taunting me.
+“The family sought advice from the town. But the town didn’t believe them and instead it peaked their curiosity. People would show up at the house just to witness it. Then one night a skeptic was beaten to the ground and left bloody.” He takes a deep breath and looks at Decker, taunting me.
 
 “In case you’re wondering, no, it wasn’t Decker, but who knows ladies and gentleman? Maybe that might be tonight. If we’re lucky.” He laughs, and the crowd joins in before handing back to me.
 
