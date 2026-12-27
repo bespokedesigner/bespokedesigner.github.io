@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{ partial "page-header" . }}
+
+  {{ $image := .Params.image }}
+  {{ if and $image (ne $image "/images/image-placeholder.png") }}
+    <section class="pt-8">
+      <div class="container">
+        {{ partial "image" (dict "Src" $image "Context" .Page "Alt" .Title "Class" "w-full rounded-2xl object-cover") }}
+      </div>
+    </section>
+  {{ end }}
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          <div class="content">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}
