@@ -240,54 +240,427 @@ I push off with Declan. I notice a detail in the scar he is always trying to hid
 
 ## Draft 1
 
-Paste your first draft here.
+### Take a chance on me V1 Submitted
 
-### Draft Notes
+Word Count: <span class="sg-word-count">500</span>
 
-What did you learn from this draft? What needed fixing?
+Feedback: [https://www.loom.com/share/93e0a3d5ed02460daf7725f8fc96c9cd](https://www.loom.com/share/93e0a3d5ed02460daf7725f8fc96c9cd)
 
-### Feedback
+- <span class="sg-commandments">5 commandments</span>
+- <span class="sg-line-notes">notes</span>
 
-Feedback received on this draft.
+He grips the barrier tightly. “Full disclosure,” he says, avoiding my eyes. “I’ve never skated in my life.” I blink. “What? We’ve been on the ice for 20 minutes. Why didn’t you say?” Taking his hand, I lead him to a bench.
+
+Unlacing his skates, he smiles at me, “Ava, I want to take you on a date.” <span class="sg-commandments">[Inciting Incident]</span> He looks into my eyes. I reach down to unlace my boots, digging fingers into the leather. “Declan, you hardly know me.”
+
+“Ava, I’ve known you since we were five” I take a breath; his knee bumps mine. I force myself to meet his eyes. “You’re amazing, Declan. Really. <span class="sg-line-notes">But I’m… scared.” [Telling. Too early. It allows the antagonist to handle her main objection right out of the gate. There’s no misattuned dialogue because he knows exactly what’s going on.]</span> I say quickly, before getting up and handing back our rental skates.
+
+He’s ordered hot chocolates. Smiling, I sit opposite him. He leans in. “Scared, of what?” he whispers. I take a breath. “Of choosing wrong again.” The words scrape out. “Of liking someone miles away. Of getting attached and waking to find I was just…” I swallow hard. “A weekend distraction.” He breathes sharply, reaching to take my hands in his.
+
+“I’m not him,” he says quietly.
+
+“I know,” I whisper. “That’s what makes this harder. I need to be on my own for a while.” I pull my hands away.
+
+His phone buzzes. He reaches into his pocket and glances at the screen. Then without a word he walks out of the café, phone to his ear, and doesn’t look back. That sudden exit, the secret call—it feels all too familiar. Like how it broke me before. I swallow hard. But maybe …
+
+Five minutes pass.
+
+I look around. He’s not coming back.
+
+Six minutes.
+
+That’s all it takes for the old fear to come crawling back.
+
+I stand. Slowly. My legs feel shaky — but my body is already moving towards the exit.
+
+That’s when I hear him.
+
+“Ava—wait.” He’s breathless, cheeks flushed. Not gone. Not like him.
+
+“My train’s delayed,” he says, rushing the words. “I need to take an earlier one.”
+
+“Here.” He offers me an envelope. “Open it?” I pull out two glossy tickets. My eyes light up. Six weeks. Beginners’ skating course. He swallows. “I want real time with you. Not just weekends. I’m choosing you.”
+
+I stare at the tickets. Six weeks. Not a fling. And he chose this even after I refused.
+
+My chest tightens. Fear and something dangerously like hope twist together.
+
+<span class="sg-commandments">“I’m still scared,” I whisper. “That hasn’t gone away.” [Turning Point]</span>
+
+“I know.” He says it so softly. I look up, at the boy who took two trains here. Who can’t skate. Who ran off to buy us time. Who came back.
+
+My voice shakes. <span class="sg-commandments">“Okay… yes. I’ll go on a date with you.” [Climax}</span>
+
+His eyes widen. Like he knows this yes cost me something.
+
+“But you’ll have to be patient. I’m still healing.”
+
+“Good,” he says with a crooked smile. “I’m not looking for perfect. Just you.”
+
+<span class="sg-commandments">He stands and offers his hand. Trembling, terrified, hopeful — I take it.[Resolution]</span>
+
+### Notes
+
+- Inciting Incident works. Antagonist asks protagonist on the date. That’s good.
+- Crisis isn’t balanced. It’s too easy to choose “yes” since the real cost of being hurt again has been decreased instead of increased.
+- You need to add complexity. There must be “more” underneath the surface that will make it harder to say yes, despite her feelings, and despite his feelings for her.
+
+### Homework Assignment
+
+- Stay with this scene type of the “Take A Chance on me”
+- Rewrite it again and ramp up the crisis and make it as hard as a decision as you can
+
+Constraints remain the same:
+
+- word count: max. 500
+- POV: 1st Person Strict
+- Tense: Present
+- Balanced mix of Dialogue and Physical Action
+- Setting: Performing a physical task (e.g., washing dishes, walking)
+
+Focus:
+
+- Introducing trust stakes and subtle emotional tension
+- Integrating physical activity with early-stage dialogue
+- Keep momentum in a grounded, everyday setting
+
+Structural Overview:
+
+- Inciting Incident: Antagonist asks the Protagonist on a date
+- Crisis: Trust Dilemma
+- Climax: The Protagonist says yes or no
+
+### Training
+
+- Building Capacity
+- Raising the Stakes
+- Balancing the Stakes
 
 ---
 
 ## Draft 2
 
-Paste your second draft here.
+### Take a chance on me V2 Submitted
 
-### Draft Notes
+- <span class="sg-antagonist">can be left out</span>
+- <span class="sg-commandments">5 commandments</span>
+- <span class="sg-line-notes">notes</span>
 
-What changed and why?
+<span class="sg-antagonist">I need to say goodbye to something I could never have. I leave tomorrow to honour the betrothal and save my family.</span>  
+<span class="sg-antagonist">“Promise me you believe you are doing the right thing.” My mother’s voice. [This is telling to artificially set up the stakes. But we want this information to naturally be included in the scene itself. Especially when it’s important. And I think it is, since this makes Ava’s dilemma stronger of whom to choose.]</span>  
+The rink is exactly as I left it. He is behind the counter <span class="sg-line-notes">[of what? I had to read his multiple times to understand he’s a barista of some sorts]</span>. I change into my skates and push off. I glide to the bench nearest him.  
+“Here, it’s hazelnut with chocolate. Your skating drink of choice.”  
+And there he was. Standing in the same worn clothes I saw him <span class="sg-line-notes">[To make his occupation clear, call it out. Talk about an apron that he’s wearing.]</span> in last Saturday. But today, he did not look away when I caught his eye. He looked like a man with something to lose.  
+“You remember that?”  
+“Of course. I’m a stickler for details. Especially the ones you think don’t matter.”  
+I wrap my hands around the mug.  
+“What music is inspiring you today?”  
+“I don’t have any.”  
+His fingers reach inside his jeans pocket.  
+“Tell me — who are you trying to escape?” He pulls out a small MP3 player, complete with tangled headphones.  
+<span class="sg-antagonist">And just like that, my heart betrays me, and I fall once again. [Telling]</span>  
+He hands me the earbud. Our hands touch. I notice the scar he tries so hard to hide. A tangle of letters etched into his palm. He opens his mouth, hesitates, then — too fast, too hopeful — <span class="sg-commandments">“Would you do the honour of going—” [This is meant to be the inciting incident, but the reader does not know what is it that the antagonist wants from the protagonist.]</span>  
+The light catches the cursed gem, holding me prisoner on my finger. I immediately hide it. His smile fades, his body goes tense. And his earbud falls to the ground with a thump. He pulls away from me.  
+Refusing to let this be the last memory, I take both earbuds and place them in my ears. I hear the opening chords of my favourite song. My thumb brushes the ring.  
+“It’s just a playlist,” he says. “Please don’t make it weird!”  
+I take out the earbud and take his hand. He pulls away.  
+“You’ve never skated before, have you?  
+Holding out my hand. “Trust me,” I say.  
+“You go ahead,” he says, as he looks at the ice. “I don’t want to fall.” He takes the earbud from my hand.  
+“You won’t.”  
+“You can’t promise that.”  
+“If we fall, we’ll do it together with style. I can promise that,” I say, as I lift a loose strand of hair and tuck it behind my ear. I resume the music. <span class="sg-line-notes">He awkwardly places his scuffed Nikes on my pristine white boots. [Is that possible?]</span> I push off into the middle of the rink. We wobble a little. I pull him in closer.  
+“Are you sure this is a good idea?”  
+“Probably not.”  
+The light catches the ring again.  
+“You’re thinking too much,” I say, lifting his chin to look at me. “I’m trying not to.” I press the earbud to his ear. A strand of hair falls loose. He reaches for it before I can. He tucks it behind my ear. I smile and blush, and my breath catches as we are now gliding as one. He is laughing. I am laughing. Gaining in confidence, he holds out his hand. I take it.  
+I hear the door open. My smile fades. He leans in, I pull away. We fall onto the ice together. I am lying chest-first on the ice. He’s already trying to stand. He apologises. I am too busy laughing. I pull him down to join me.  
+“I’d said we’d fall in style,” I whisper. That’s when I notice a white, elegant envelope. Upon the cream paper are the words —
 
-### Feedback
+*Miss Avaline Cavendish*  
+*You are cordially invited to attend*  
+*The Winter Ball*  
+*Blenheim Palace*  
+*This evening at eight o’clock*  
+*Hosted by Declan Spencer-Churchill, Duke of Marlborough*  
+*In honour of his inheritance of the Blenheim estate*  
+*As his intended.*
 
-Feedback received on this draft.
+My body goes still. I read the words again.  
+My mother said no one could truly love me. But he has always known exactly who I am. And he asked anyway.  
+My hands are shaking as I hold on to it.  
+We gaze into each other’s eyes, and then I hear someone clear their throat. I look up to find my betrothed, dressed in all his elegant finery, staring at our closeness, his face frozen in despair. He holds out his hand to me. But I ignore it.  
+I help Declan to his feet. He notices the gentleman. Before either of them can speak, I motion for him to stand on my boots again.  
+Slowly, I loosen the ring from my finger.  
+I hold it for one last moment.  
+Then I open my hand.  
+I push off with Declan. I notice a detail in the scar he is always trying to hide. It isn’t a random jumble of letters etched into his hand. It is a reminder of exactly who he has always been.
+
+### Notes
+
+- Good job working out some new “revelation” for the protagonist, meant to throw her into a crisis.
+- There is no conflict in the scene. Ava and Declan both want the same thing, in the same way.
+- No real crisis: The “stakes” stated in the beginning have no impact on her. She’s not facing a difficult choice at all. Even if her betrothed helped her family with something financially, since Declan is coming from money, too, and she loves him, and wants to be with Declan anyway, she’s not even facing a dilemma. The choice is simple. Being with Declan, in that case, is the better option, clearly. That is why the scene is not working. The problem is not a problem. It’s a one-sided problem with a simple solution. You need to include stakes. You need to build up towards a real crisis where there is no right or wrong choice. Both must be “shitty” option.
+- Please follow the 5 commandments for a “Take A chance on me” scene.
+  - Inciting Incident: Invitation on a date, being asked out
+  - Progressive Complications and Turning Point: the protagonist must be resisting, finding different ways how they can “avoid” agreeing, while the stakes rise through their interaction with the antagonist, until their final refusal
+  - Crisis: The antagonist is still not letting go. They make one final ultimatum that throws the protagonist into a crisis, where they internally have to weigh their options, and both come with something good and something bad (see video on crisis)
+  - Climax: Agree or disagree. Trust them or not? – Must be expressed in a literal action or dialogue.
+  - Resolution: Reaction from the world in response to the protagonist’s decision
+
+### Next Assignment
+
+- We do one more rewrite of this scene before we move on to the next.
+- Please focus on the “Take A Chance on Me” Scene. Do not come up with something new. Just explore this situation between Ava and Declan and think about ways that will make it a lot harder for Ava to say “No”. At the moment, the crisis is unbalanced. It’s not even a crisis. So, there must be pros and cons for both choices, balanced stakes.
+- Do not include a third person yet in the scene. Just make it about Ava and Declan.
+- Please consider the POV & Tense: 3rd Person Strict, Present OR 1st Person Strict, Past Tense
+
+### Scene Details
+
+Note: I decided to stick with the Take a Chance on Me scene between Ava and Declan, as I am falling in love with these characters. I plan to look at the next scene suggested whilst waiting for this feedback. My own feedback for this scene is that the opening lines could be stronger. “Promise me you believe you are doing the right thing.” My mother’s voice. Seems a little out of place and would love to get this more integrated. But I didn’t want to lose the meaning of it, as it sets up the ending.
+
+1. **What are the forces of Antagonism?**  
+   Declan and the betrothed
+2. **Who is the Protagonist?**  
+   Ava
+3. **What do the forces of Antagonism want the Protagonist to do?**  
+   Declan wants Ava to choose him over her betrothal before she leaves tomorrow.
+4. **What does the Protagonist want to do?**  
+   Ava wants to say goodbye cleanly and honour her betrothal, but underneath, she wants to choose Declan and cannot admit it.
+5. **What is the 1 emotion the reader will experience?**  
+   Love
+6. **What is the Inciting Incident?**  
+   Declan begins to ask Ava on a date
+7. **What is the Turning Point?**  
+   <span class="sg-antagonist">Ava reads the invitation and discovers Declan’s true identity. – A turning point is the protagonist’s last refusal. What you mentioned here is the final push that throws her into a crisis after she refused.</span>
+8. **What is the Crisis?**  
+   <span class="sg-antagonist">If Ava chooses Declan she dishonours her betrothal and her family faces ruin. If she honours her betrothal, she loses the only person she has ever freely chosen. She cannot have both. — this is not coming across at all.</span>
+9. **What is the Climax?**  
+   Ava loosens the ring from her finger and opens her hand, letting it fall onto the ice.
+10. **What is the Resolution?**  
+    Ava pushes off across the ice with Declan and sees the scar clearly for the first time. She understands that someone has always known exactly who she is. The life she was assigned has been left on the ice behind her.
+11. **Who won the scene?**  
+    <span class="sg-antagonist">Ava wins her freedom. Declan wins her choice. [Both win. Means, there was no crisis since there are no stakes included.]</span> The betrothed and everything he represents loses. <span class="sg-line-notes">The cost of that winning — her family’s security — remains unresolved and belongs to what comes next. Although Declan’s stakes are not on the page, and I did try, they do belong in the next scene as the word count did not allow me to add them without causing confusion to SAM. [We are writing in the constraint of one scene. This is our practice ground. It’s not about planning a novel, or follow-up scenes. Not yet. What the reader must know must be in the scene itself.]</span>
 
 ---
 
 ## Draft 3
 
-Paste your third draft here.
+### Take a chance on me V3 Submitted
 
-### Draft Notes
+Feedback: [https://www.loom.com/share/45f9970820e94e748cb3117d4b7e707f](https://www.loom.com/share/45f9970820e94e748cb3117d4b7e707f)
 
-What changed and why?
+- <span class="sg-commandments">5 Commandments</span>
+- <span class="sg-line-notes">Notes</span>
+- <span class="sg-antagonist">Leave it out</span>
 
-### Feedback
+I push off from the barrier and glide into the centre of the rink, my hands wrapped tightly around myself for warmth. My phone is in my leggings pocket, keeping me on track throughout. I hum without thinking – three bars of something I won’t name – and I look at the clock, sigh and do another lap <span class="sg-antagonist">because I’m not ready to leave yet. [This is commentary. Writing in first person present tense easily lets you fall into statements that don’t move the scene forward. It just evokes questions like: Why is she not ready to leave yet? If she is secretly looking for Declan and that’s why she does not want to leave yet, then “show” how she’s scanning the ice and looking around so the audience sees she’s distracted. And then she bumps into someone or almost (that would also make the next foreshadowing, comment line obsolete.)]</span>  
+I don’t see him until it’s too late.  
+<span class="sg-commandments">He skates towards me at a speed he can’t control. I move out of the way just in time, and he hits the barrier with a thud that echoes across the empty ice rink. [Inciting Indcident]</span> Pushing to stand up, he grips the barrier with both hands, breathing hard.  
+<span class="sg-line-notes">“Full disclosure,” he says, not quite meeting my eyes. “I can’t skate.” He loses his grip and falls again.</span>  
+<span class="sg-line-notes">“Don’t you work here?” I say, reaching out my hand to help him up. He takes it, but he doesn’t let go straight away, not until he’s found his footing.</span>  
+<span class="sg-line-notes">“I’m a Barista. But free time on the ice is a perk.” He attempts a smile. “Today I was feeling brave.”</span>  
+<span class="sg-line-notes">“Just today?” I tilt my head. “What about last week? And the week before that?”</span>  
+<span class="sg-line-notes">He doesn’t answer immediately. “I agree, you helping me up is becoming quite a habit.”</span>  
+<span class="sg-line-notes">I should skate away, but instead I linger whilst he brushes himself down.</span>  
+<span class="sg-line-notes">“You’re a member here, right?”</span>  
+<span class="sg-line-notes">“Yes, for a couple of months now”</span>  
+<span class="sg-line-notes">“So you have tickets for tonight?”</span>  
+<span class="sg-line-notes">“I tried. But they sold out whilst I was in line.”</span>  
+<span class="sg-line-notes">“Yeah, I heard they went pretty fast”</span>  
+<span class="sg-line-notes">He reaches into his back pocket and takes out two glossy tickets.</span>  
+<span class="sg-line-notes">“Another perk of the job, I suppose?”</span>  
+<span class="sg-line-notes">“Absolutely not. Those cost me half my rent money, and I’ll most likely be sleeping in my car next month when I can’t pay the rent. But the memories will be worth it.” He puts the tickets back into his pocket.</span>  
+<span class="sg-line-notes">“You’ll have to fill me in next week on how it goes.” [A lot of on-the-nose dialogue. Things they already know and things that give a fitting answer to a question. Check the video above for misattuned-dialogue. Overall, we can minimize this dialogue and move faster to the inciting incident. Because the question to ask her out and him bumping into the barrier is disconnected now. So, the unexpected event was that she was almost mowed over.]</span>  
+“Or, you could be my plus one, and we can grab dinner afterwards?”  
+“I don’t have anything to wear?”  
+“What you have on is just perfect”  
+“And what about dinner?”  
+“I’ll lend you my coat”  
+“Why me?” I say, glancing around the rink.  
+“Because I know the playlist. And I need someone who knows every word to Ronan Keating’s ‘When You Say Nothing at all’ — don’t deny it, you were humming it earlier.”  
+My pocket vibrates, I take out my phone, and a reminder pops up.  
+“I need to complete my lap”, I say, checking my watch. I pull away and skate the third lap of the ice. He attempts to skate beside me, trying to keep up and wobbling with every push. Eventually, he lets me go; he waits for me by the barrier as I come to a stop.  
+“So about tonight?”  
+<span class="sg-line-notes">“The truth is, I have a whole evening planned for myself. I’m going to see a movie, and I didn’t expect this; it breaks my plan” [On the call, we talked about different ways to ramp up the stakes. You’re stating what she wants here. This is something she has to give up in order to go out with him. I have more notes on this. See Video]</span>  
+The same reminder pops up, and I swipe up to complete it before putting it away. Looking down at the ice, I bite my lip and say loud enough so he can hear,  
+<span class="sg-line-notes">“This is the only place I can be just me. I’m not willing to give that up.”</span> <span class="sg-commandments">[Turning Point?]</span>  
+“You’ve been sharing it with me every Saturday for weeks. The damage is already done. What are you actually protecting?”  
+I skate several small circles in front of him as he jumps up and sits on the barrier.  
+“OK, instead of dinner afterwards, <span class="sg-line-notes">let me take you to see that movie”</span>  
+“You like to watch movies?” I say coming to a stop.  
+He holds out his arms in front of him to steady me.  
+“Who doesn’t. If you agree to come with me tonight, <span class="sg-line-notes">I’ll purchase another ticket, and we can sit in complete silence for two hours, and I’ll even drive you home afterwards</span>.” I stand still and look at him properly for the first time. His arm is trembling slightly. He reaches into his back pocket and takes out his phone. He starts scrolling through the local cinema listings. I move in closer to him. He stops at the film I’m going to see.  
+He looks down at the ice and says quietly to himself, “You know what the worst part of Saturday nights is? <span class="sg-line-notes">You can have a perfectly fine time and still drive home feeling like you missed something.”</span> He looks up at me. <span class="sg-line-notes">“Sorry, that’s what my mum always said, and I never understood it till now.”</span>  
+“Declan. A word,” A stern voice calls from behind us. He sighs. He puts his phone back into his pocket. He looks back at me, but doesn’t move.  
+“The event starts at seven. I need to know before I leave the ice.”  
+<span class="sg-commandments">I look down at the ice. Then at the exit. Then back at him. [Crisis]</span>  
+I notice his hand trembling more than before, and I reach for him to steady it and smile. My voice shakes. <span class="sg-commandments">“Okay. Yes.” [Climax]</span>  
+<span class="sg-commandments">He reaches into his back pocket and places the ticket into my palm. I see my full name inscribed on it. [Resolution]</span>
 
-Feedback received on this draft.
+### Notes
+
+- Good job on working with the 5 commandments. This scene is technically working!
+- The gap between turning point and crisis is too big. It’s basically Declan just throwing out one argument after the other in favor of going out with him. She is only refusing twice. She’s not having a hard time making a choice.
+- Objects of Desire and Stakes must be included.
+- You are still making it too easy on Ava.
+
+### Next Assignment
+
+Logline: The Protagonist is caught doing something they shouldn’t be doing and risks being shunned by the group.
+
+Genre: Status  
+Emotion: Shame  
+Threat: Social  
+Scene Type: Status  
+Word Count: 800
+
+- POV: 1st or 3rd Person (Strict)
+- Tense: Past
+- Setting: Confined space
+- Dialogue: 80% Dialogue
+- more information see Tim’s video above
+
+**Focus:**
+
+- Writing clear status dynamics through language and behavior
+- Sustaining verbal tension across a single location
+- Managing power shifts without physical action
+
+- Inciting Incident: Protagonist is discovered doing something disapproved of by the group
+- Crisis: Status Dilemma
+- Climax: The Protagonist gives into the group or stands their ground
+
+### Scene Details
+
+Add your analysis of your scene by answering the questions below:
+
+1. **What are the forces of Antagonism?**  
+   Declan
+2. **Who is the Protagonist?**  
+   Ava
+3. **What do the forces of Antagonism want the Protagonist to do?**  
+   Go on a date with him – sold-out event later that evening
+4. **What does the Protagonist want to do?**  
+   Go home and resume her schedule of tasks, one of which is going to the movies alone
+5. **What is the 1 emotion the reader will experience?**  
+   Love
+6. **What is the Inciting Incident?**  
+   Declan crashes into the barrier, narrowly missing her. Ava helps him up.
+7. **What is the Turning Point?**  
+   “This is the only place I can be just me. I’m not willing to give that up.”
+8. **What is the Crisis?**  
+   “Declan. A word,” A stern voice calls from behind us. He sighs.
+9. **What is the Climax?**  
+   My voice shakes. “Okay. Yes.”
+10. **What is the Resolution?**  
+    He reaches into his back pocket and places the ticket into my palm. I see my full name inscribed on it.
+11. **Who won the scene?**  
+    Ava goes from being alone to spending the evening with someone she likes, and is willing to put his job on the line and not pay his rent so he can afford to get the ticket for her.
 
 ---
 
 ## Draft 4
 
-Paste your fourth draft here.
+### Take a chance on me
 
-### Draft Notes
+Feedback: [https://www.loom.com/share/038e14902e064f2b8128b318e7a1dcfa](https://www.loom.com/share/038e14902e064f2b8128b318e7a1dcfa)
 
-What changed and why?
+He skates backwards in front of me. Matching my speed. I outstretch my arms, ready for the jump. <span class="sg-commandments">He cuts across me</span>. <span class="sg-commandments">[Inciting Incident]</span> I stumble but catch myself as I land in the gouge he carved. “You never trusted the toe pick.” I don’t look at him.  
+“I trust the toe pick. I just stopped trusting the catch.” I glide backwards on a deep outside edge, arms lifted, chin up. My blade leaves a single clean line. He churns up the ice.  
+“You always jump before you’re ready.” He leans low into a sprint, shoulders forward, stickless but still in game stance.  
+“You were supposed to be ready.” My blade slips. I steady myself and skate away from him. He catches up with me.  
+“You’re going to skate like I wasn’t the one who caught you?”  
+“You caught me. Then you dropped me.” He accelerates into a sprint. I widen my arms and skate a circle around him. He stops hard, spraying ice across me. I don’t flinch. I continue skating. My coach calls me over. His coach calls him. He hesitates. I don’t wait for him to decide. I turn first.  
+I hear the music building, the crowd is settling, and the announcer introduces the pairs. I look for my partner. He’s not there.  
+“Ava. Where’s your partner?” My coach says through gritted teeth.  
+<span class="sg-line-notes">The clock counts down to our allotted time on the ice. I check my phone. Nothing. The officials signal to me that we have two minutes. Scouts are watching. Everyone sees me standing alone. My name lights up on the boards around the rink. The crowd are buying the program with my face on the front cover. Headlines say I could go all the way. Now all I see is the headline: Local hope misses Olympic window. I see the official making a note. I see my mum looking concerned in the stands.</span>  
+<span class="sg-line-notes">I hear Declan’s name being chanted further down the ice. I see him skating to score a shot. But then he suddenly stops and looks my way. Someone crashes into him and takes him down. There are shouts as he’s been taken off the ice, but instead of waiting on the sidelines, he looks over again. He gets up to leave. His coach shouts, “Get back on!” Someone shouts, “Scouts watching”. I see his dad, his head hanging in his hands. His coach physically grabs his arm and says, “You walk now, you’re benched for the rest of the season.” His jaw tightens. He looks up at the scoreboard. Then at me. He pulls free. [Ava is not doing anything. She’s passive. Declan is the one in this scene who is facing the hard choice. Will he play for his team and let Ava stand alone and miss her shot. OR will he skate with her so she can reach her dream even if it comes of the cost of his, but at least, he might “get the girl”]</span>  
+“Five seconds!” the announcer calls.  
+“I’m not walking away this time.” He skates toward me, not slowing.  
+“Ava. Not again.”  
+The whistle shrieks behind him.  
+“That was your scholarship,” I say.  
+His jaw tightens.  
+“And this is your only window.”  
+He doesn’t look back at the game.  
+“Is it, or is it not true that you need a partner?”  
+My coach squints, scans his badge, and his eyes flick up.  
+“He’s good to skate with you.”  
+He takes off his hockey jersey, underneath – not pads. Black stretch fabric. Figure cut. Coach hands him a set of black skates, and he doesn’t hesitate to swap his over.  
+He skates towards me and nudges my shoulder.  
+“This is crazy. You don’t even know the program.”  
+“I know you.”  
+I stare at him. The clock is still ticking.  
+I hear the crowd shouting my name, and I hear my coach shouting at the countdown. My breath catches, and I forget the clock for half a second.  
+“…I don’t know if I can get back up.”  
+My fingers curl into my sleeve.  
+I pull my hand back before he can take it.  
+“If we do this, we don’t look at them.”  
+He nods.  
+He steps into position.  
+Places his left hand where it needs to be.  
+The announcer says, “Two seconds”  
+“Ava,” my coach says. “Clock.”  
+The announcer says, “One second”  
+He holds out his hand.  
+I look at it.  
+Then I step forward.  
+I turn my back on the judges first.  
+Only then do I take his hand as we glide onto the ice.
 
-### Feedback
+### Notes
 
-Feedback received on this draft.
+- This scene is a combination of three different things. It starts with this performance scene, then it switches to her and all the pressure where she’S really compromised because her skating partner is not there, and then it switches over to Declan, where he has to make an impossible choice whether to kill his own dream or hers. And then it ends whether she takes a chance on him or not.
+- Additional: please write every character in their own paragraph. In the beginning, it’s confusing to follow as to who says what.
+
+### Assignment
+
+Let’s focus on Declan. Let’s turn this into a scene with an impossible choice.
+
+For context, watch Tim’s video where he talks about that comparison with the concert and the sister and the stranger. This is something similar. Though, Ava is not physically threatened, but her dream is.
+
+Primary Emotion: Dread  
+The reader feels the inevitability of loss.  
+Stakes are mutually exclusive and irreversible.
+
+The emotion comes from being forced to choose who or what is sacrificed.
+
+Crisis: Impossible/terrible Choice: Kill his dream or kill her dream?  
+A terrible choice never ends well. This is getting into the realm of horror, the horror of having to choose one thing you care about to die. Sophie’s choice – in the context of his and her dreams.  
+And it’s based in truth: We have to kill off things in our lives all the time.  
+Like a childhood dream that we have to leave behind.
+
+- Inciting Incident: Antagonist endangers someone that the protagonist cares about
+- Crisis: Fear Dilemma
+- Climax: Protagonist chooses between saving or stopping
+
+POV & Tense: 3rd Person Strict, Present
+
+Word count: 500 words.
+
+### Scene Details
+
+1. **What are the forces of Antagonism?**  
+   Declan
+2. **Who is the Protagonist?**  
+   Ava
+3. **What do the forces of Antagonism want the Protagonist to do?**  
+   To protect her Olympic qualification.
+4. **What does the Protagonist want to do?**  
+   To trust Declan again and choose love — without losing herself in the process.
+5. **What is the 1 emotion the reader will experience?**  
+   Love
+6. **What is the Inciting Incident?**  
+   When Ava looks for her partner, and he’s not there.
+7. **What is the Turning Point?**  
+   When Declan pulls free and says, “I’m not walking away this time.”
+8. **What is the Crisis?**  
+   Protect her Olympic status – refuse him – lose him again.  
+   Take his hand – risk public failure and long-term consequences – but keep him.
+9. **What is the Climax?**  
+   I turn my back on the judges and take his hand.
+10. **What is the Resolution?**  
+    We glide onto the ice together.
+11. **Who won the scene?**  
+    Ava wins the scene.
