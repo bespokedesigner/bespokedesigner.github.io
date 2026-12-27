@@ -3,11 +3,16 @@
   {{ if $image }}
     {{ partial "image" (dict "Src" $image "Context" .Page "Alt" .Title "Class" "mb-6 w-full aspect-video object-cover rounded") }}
   {{ end }}
-  <h4 class="mb-3">
+  <h4 class="{{ if .Params.subtitle }}mb-1{{ else }}mb-3{{ end }}">
     <a href="{{ .RelPermalink }}">
       {{ .Title }}
     </a>
   </h4>
+  {{ with .Params.subtitle }}
+    <p class="mb-3 text-sm font-semibold text-text-light dark:text-darkmode-text-light">
+      {{ . }}
+    </p>
+  {{ end }}
   {{ $categories:= .Params.categories }}
   {{ if $categories }}
     <ul class="mb-4">

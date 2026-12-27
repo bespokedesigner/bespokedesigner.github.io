@@ -1,5 +1,6 @@
 ---
 title: "The Ruined Estate"
+subtitle: "2025"
 description: "Kell returns to his family's haunted, snow-covered estate — where wraiths, ghouls, and a fake Foreseer await."
 date: 2026-12-27
 image: "/images/image-placeholder.png"
