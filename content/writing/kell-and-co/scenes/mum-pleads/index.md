@@ -1,0 +1,15 @@
+---
+title: "Mum Pleads"
+subtitle: "2024"
+weight: 16
+description: "In a frostbound vision of his abandoned ivy-covered home, Kell discovers blue forget-me-nots blooming on the frozen floor."
+date: 2026-12-27
+image: "/images/image-placeholder.png"
+author: "Annette McHattie"
+tags: ["kell-and-co", "scene"]
+draft: false
+---
+
+The distorted voice was whispering in my ear like it was here in the room.” Save me son please.” The room spun.
+
+I stood outside our ivy covered home. A crisp winters morning, the sun high in the sky. To my chock it looked abandoned. I stepped on the cold crunch of snow and stood in the open doorway. The room is frozen in icicles and snow. The windows were boarded up. My vision picking up the whites and blues. The front door had been left open. Exposing the house to the outside elements. I shivered. There was someone lying on the floor. It wasn’t moving. Ethan? No! The figure had a female shape to it. There were Forget-me-nots growing alongside it. Those were my mum’s favourite flowers. This was a sign there had been a struggle. The flowers would protect her much like my vines protected me. I had to wake up now! I did not want to see this. I couldn’t see this. Had the bastard finally done it? And what did that mean for me? It kept getting colder. Something drew me in. The window pane was speckled with frost. There were small animal footprints leading up to the person on the ground. How long had the figure been here? I could feel something or someone watching me. What if he was still here? What if this is a trap? I turned to look behind me when suddenly I felt a jolt of pain in my shoulder. Had he got me from behind? Then I realised it was the wound, which was instantly numbed by the cold temperature. After going over every possibility, my mind soon quietened. I moved forward, treading on the crusty cushion of frost beneath my trainers. The stench of alcohol hung heavy in the air from previous nights. Everything was still and silent. As if no one had been here for quite some time. It was as if time had stopped and had forgotten this place. “A place for leaving” That’s what mum had always said. Had she left? Or … I didn’t want to know. What if this was my only chance? Because we shared the same gift. If I touched her skin, then I should be able to see what happened. What she went through. Black Ivy had trailed up the walls. Dust and cobwebs were heavy in the air, making it difficult to breathe. As I moved towards the figure. I heard banging in the kitchen. The same banging he used to do when he was angry right before. No, I couldn’t do this. I had to leave before he found me. Then I heard his voice. “Kellin. You destroy everything. You destroyed her! You made me do this. If it wasn’t for you, she’d still be alive” I froze as I took in his words. I couldn’t move and his footsteps were getting louder. Then I heard her scream! Someone was shaking me. I heard Ethan’s voice far away and ran to it. Hoping he would not give chase. I closed my eyes for a second to catch my breath.
